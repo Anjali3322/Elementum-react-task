@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: "Gerbil";
+  src: url("./assets/fonts/Gerbil.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+  font-family: sans-serif;
+}
+.hero-title{
+  font-family: "Gerbil";
+  line-height: 1;
+  font-weight: 600;
+}
+.cursor{
+  font-weight: 600;
+  position: relative;
+}
+.cursor:hover{
+  color: #934CEC;
+  cursor: pointer;
+}
+.cursor::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #934CEC;
+  transition: width 0.3s ease;
+}
+.cursor:hover::after {
+  width: 100%;
+}
